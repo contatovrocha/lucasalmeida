@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* paleta: dourado metálico das referências (#dcb44a) sobre preto quente texturizado (#110f0c) */
-:root{color-scheme:dark;--bg:#110f0c;--ink:#f3ece0;--mut:#a9a194;--g1:#f2d98e;--g:#dcb44a;--g2:#a67c2a;--g3:#6b4f1a;--line:rgba(220,180,74,.42);--card:rgba(22,19,13,.86);
+/* paleta: dourado metálico das referências (#dcb44a) sobre preto (#000) texturizado */
+:root{color-scheme:dark;--bg:#000;--ink:#f3ece0;--mut:#c9c0ae;--g1:#f2d98e;--g:#dcb44a;--g2:#a67c2a;--g3:#6b4f1a;--line:rgba(220,180,74,.55);--card:rgba(6,6,6,.94);
   --metal:linear-gradient(115deg,#9c7425 0%,#d4aa45 26%,#f0d68a 46%,#d9b14c 60%,#a67c2a 100%)}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -27,12 +27,12 @@ a:focus-visible{outline:2px solid var(--g1);outline-offset:3px}
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='%23dcb44a' stroke-opacity='.16' stroke-dasharray='1 5' stroke-linecap='round'%3E%3Ccircle cx='300' cy='300' r='120'/%3E%3Ccircle cx='300' cy='300' r='190'/%3E%3Ccircle cx='300' cy='300' r='260'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-size:720px;background-position:-260px 62%}
 .photo{position:absolute;top:0;left:0;right:0;height:64svh;max-height:620px}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0;
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0;filter:contrast(1.08) brightness(.92);
   -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
-.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,15,12,.45),transparent 18%,transparent 50%,rgba(17,15,12,.85) 92%)}
+.photo::after{content:"";position:absolute;inset:0;background:radial-gradient(75% 60% at 50% 38%,transparent 40%,rgba(0,0,0,.75) 100%),linear-gradient(180deg,rgba(0,0,0,.5),transparent 18%,transparent 48%,rgba(0,0,0,.9) 90%)}
 
 header{position:relative;z-index:2;display:flex;align-items:center;justify-content:flex-end;padding:calc(12px + env(safe-area-inset-top,0px)) 16px 0}
-.ig{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);background:rgba(17,15,12,.55);color:var(--g)}
+.ig{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);background:rgba(0,0,0,.6);color:var(--g)}
 .ig svg{width:20px;height:20px}
 
 .body{position:relative;z-index:2;padding:calc(64svh - 215px) 16px calc(16px + env(safe-area-inset-bottom,0px))}
@@ -72,7 +72,7 @@ h1{margin:0;font:700 clamp(46px,13vw,60px)/.95 "Cormorant Garamond",Georgia,seri
 /* clube */
 .club{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-top:10px;min-height:118px;padding:12px;border-radius:18px;overflow:hidden;border:1px solid var(--g)}
 .club>img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
-.club::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(17,15,12,.88) 0,rgba(17,15,12,.38) 50%,rgba(17,15,12,.06)),linear-gradient(0deg,rgba(17,15,12,.55),transparent 55%)}
+.club::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.88) 0,rgba(0,0,0,.38) 50%,rgba(0,0,0,.06)),linear-gradient(0deg,rgba(0,0,0,.55),transparent 55%)}
 .club>img.brand{position:relative;inset:auto;z-index:2;width:92px;height:auto;object-fit:contain;filter:drop-shadow(0 1px 2px rgba(0,0,0,.7))}
 .club .cta{position:relative;z-index:2}
 
